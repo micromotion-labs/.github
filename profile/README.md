@@ -5,7 +5,7 @@ We build perception SDKs for edge devices. **MicroMotion** reads facial micro-mo
 **Live browser demo** — your video never leaves your device:
 [micromotion-labs.github.io/micromotion-samples/browser-demo](https://micromotion-labs.github.io/micromotion-samples/browser-demo/)
 
-- Solutions: [site-ai-gateway.com/solutions](https://site-ai-gateway.com/solutions/)
-- Evaluation (30-day license): [Evaluation](https://site-ai-gateway.com/en/solutions/evaluation/)
+- Solutions: [forwarddeployedge.com/solutions](https://forwarddeployedge.com/solutions/)
+- Evaluation (30-day license): [Evaluation](https://forwarddeployedge.com/en/solutions/evaluation/)
 
 Contact via the website.
